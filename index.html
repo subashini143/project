@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html ng-app="employeeApp">
+<head>
+<meta charset="UTF-8">
+<title>Employee Directory</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular.min.js"></script>
+<script src="app.js"></script>
+</head>
+<body ng-controller="EmployeeController">
+
+<div class="container">
+  <h1>Employee Directory</h1>
+  
+  <!-- Search -->
+  <input type="text" ng-model="searchTerm" placeholder="Search employees">
+
+  <!-- Employee Cards -->
+  <div class="cards">
+    <div class="card" ng-repeat="emp in employees | filter:searchTerm | limitTo: pageSize : (currentPage-1)*pageSize">
+      <img src="https://i.pravatar.cc/150?img={{emp.id}}" alt="profile">
+      <h3>{{emp.name}}</h3>
+      <p>{{emp.position}}</p>
+      <span class="badge {{emp.department | departmentClass}}">{{emp.department}}</span>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <button ng-disabled="currentPage === 1" ng-click="prevPage()">&#8592;</button>
+    <span>Page {{currentPage}} of {{totalPages()}}</span>
+    <button ng-disabled="currentPage === totalPages()" ng-click="nextPage()">&#8594;</button>
+  </div>
+</div>
+
+</body>
+</html>

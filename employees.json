@@ -1,0 +1,12 @@
+[
+  {"id": 1, "name": "Alice Johnson", "position": "Software Engineer", "department": "IT"},
+  {"id": 2, "name": "Bob Smith", "position": "Project Manager", "department": "Operations"},
+  {"id": 3, "name": "Charlie Brown", "position": "HR Manager", "department": "HR"},
+  {"id": 4, "name": "David Lee", "position": "QA Engineer", "department": "IT"},
+  {"id": 5, "name": "Emma Davis", "position": "UI/UX Designer", "department": "Design"},
+  {"id": 6, "name": "Frank Miller", "position": "DevOps Engineer", "department": "IT"},
+  {"id": 7, "name": "Grace Wilson", "position": "Accountant", "department": "Finance"},
+  {"id": 8, "name": "Hannah Moore", "position": "Marketing Executive", "department": "Marketing"},
+  {"id": 9, "name": "Ian Clark", "position": "Support Engineer", "department": "Support"},
+  {"id": 10, "name": "Jane Turner", "position": "Team Lead", "department": "IT"}
+]

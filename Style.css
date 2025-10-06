@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f8;
+  text-align: center;
+  color: #333;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  color: #2c3e50;
+}
+
+input {
+  padding: 12px 20px;
+  width: 300px;
+  border-radius: 50px;
+  border: 1px solid #ccc;
+  margin-bottom: 30px;
+  font-size: 1em;
+  outline: none;
+  transition: 0.3s;
+}
+input:focus {
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Card layout */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin: 5px 0;
+  font-size: 1.2em;
+}
+
+.card p {
+  margin: 3px 0;
+  font-size: 0.95em;
+  color: #555;
+}
+
+/* Department badges */
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 0.8em;
+  margin-top: 8px;
+}
+.badge.it { background: #3498db; }
+.badge.hr { background: #e67e22; }
+.badge.finance { background: #2ecc71; }
+.badge.marketing { background: #9b59b6; }
+.badge.design { background: #e74c3c; }
+.badge.operations { background: #f1c40f; color: #333; }
+.badge.support { background: #1abc9c; }
+
+/* Pagination */
+.pagination {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.pagination button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #3498db;
+  color: white;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.pagination button:hover:not(:disabled) {
+  background: #2980b9;
+}
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 1em;
+}
